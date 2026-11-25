@@ -1,8 +1,8 @@
-﻿{
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.0.3/StreamBox-1.0.3.apk",
-  "sha256": "1b95a6ff66c8eded61779e9f216662fe4889fa3c806f366d83f9d3bdab49c2fe",
-  "changelog": "Removes the in-app browser and web promo sections. Manual updates can still be downloaded from the GitHub releases page in your browser. Includes the in-app update install fix.",
-  "minVersionCode": 1
+{
+    "versionCode":  5,
+    "versionName":  "1.0.4",
+    "apkUrl":  "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.0.4/StreamBox-1.0.4.apk",
+    "sha256":  "437e9092bacec6c470e7253814fea9370cbb2ab3783e22db5c562ef0653a9107",
+    "changelog":  "Much faster downloads via parallel HTTP/1.1 TCP sockets (10 concurrent DASH segments, 6 concurrent MP4 slices), plus multi-resolution DASH quality switching and offline MPD export fixes.",
+    "minVersionCode":  1
 }
