@@ -16,9 +16,9 @@
   "linuxDebSha256": "247c74adc85503e99086aa08a087a929800115700c8dea16e3f51dbb8bbfbf33",
   "linuxTarUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.2.2-desktop/StreamBox-v1.2.2-linux-amd64.tar.gz",
   "linuxTarSha256": "a4a5c232c194e0123eeaa993689a0a6599c9a0dfdf6bb683b75f4c37d1a433a0",
-  "macVersionCode": 6,
-  "macVersionName": "1.2.1",
-  "dmgUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.2.1-macos/StreamBox-v1.2.1-macos-arm64.dmg",
-  "macUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.2.1-macos/StreamBox-v1.2.1-macos-arm64.dmg",
-  "macSha256": "dcd122fb975852ab59022521bbe7b85e5e53622b6c0c1dc909820392dd653b61"
+  "macVersionCode": 7,
+  "macVersionName": "1.2.2",
+  "dmgUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.2.2-macos/StreamBox-v1.2.2-macos-arm64.dmg",
+  "macUrl": "https://github.com/abdul-karim-mia/streambox-releases/releases/download/v1.2.2-macos/StreamBox-v1.2.2-macos-arm64.dmg",
+  "macSha256": "6604c336360e8e4b8b930d64f917e6f4ae0b0a5e1cea75302f113cabd080663a"
 }
